@@ -1,0 +1,30 @@
+.navbar{
+margin: 20px;
+
+}
+
+
+
+ul li{
+    display: inline-block;
+    float: right;
+    margin-right: 50px;
+    margin: 20px 20px;
+}
+
+.nav-container{
+display: inline;
+max-width: 1200px;
+align-items: center;
+justify-content: space-between;
+}
+
+#logo img{
+    width: 10px;
+    height: auto;
+
+}
+#img{
+    width: 40px;
+    
+}
